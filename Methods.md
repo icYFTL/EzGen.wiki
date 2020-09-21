@@ -2,7 +2,7 @@
 
 #### GET REQUEST
 
-**URL**: `https://icyftl.ru/ezgen/api/generate`
+**URL**: `https://icyftl.ru/ezgen/api/get_token`
 
 **Result**: token with length=32.
 
