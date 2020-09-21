@@ -6,8 +6,6 @@
 
 **Result**: token with length=32.
 
-########################################################################
-
 ## Generate report:
 
 #### POST REQUEST
